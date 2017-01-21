@@ -9,6 +9,8 @@ This will guide you through setting up the build environment for JumpGo for Wind
 ### Opening the Project
 > If you have not [cloned the JumpGo for Windows sources](https://github.com/JTechMe/JumpGo-for-Windows/wiki/Getting-the-sources), please do so before continuing.
 
+>If you are using the Surface Pro 3, 4, Book or other High DPI display please see [this page for instructions](https://github.com/JTechMe/JumpGo-for-Windows/wiki/Graphics-and-Displays#displays-with-high-dpis) on getting the visual designer to render correctly.
+
 After all Visual Studio related installations are complete:
 * Run Visual Studio 2015
 * Click **File>Open>Project or Solution**
