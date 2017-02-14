@@ -2,7 +2,8 @@
 This will guide you through setting up the build environment for JumpGo for Windows.
 
 ### Installing the build tools
-```Please note, Visual Studio 2017 RC will open and build JumpGo for Windows, however, VS2017 will not be supported until Microsoft releases Visual Studio 2017 on March 7th.
+
+> Please note, Visual Studio 2017 RC will open and build JumpGo for Windows, however, VS2017 will not be supported until Microsoft releases Visual Studio 2017 on March 7th.
 
 * Download **Visual Studio Community** from https://www.visualstudio.com/
 * Install with **VB.NET** and **C#** language support
